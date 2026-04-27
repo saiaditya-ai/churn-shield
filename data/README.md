@@ -1,0 +1,2 @@
+Download the IBM Telco Customer Churn dataset from the following URL, or the notebooks will download it automatically from:
+https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
